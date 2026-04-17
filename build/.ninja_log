@@ -1,0 +1,17 @@
+# ninja log v5
+4	351	1776441211509860968	tftp_gui_autogen/timestamp	609599be14468a97
+4	351	1776441211509860968	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/timestamp	609599be14468a97
+4	351	1776441211509860968	tftp_gui_autogen/mocs_compilation.cpp	609599be14468a97
+4	351	1776441211509860968	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp	609599be14468a97
+352	5064	1776441216235896789	CMakeFiles/tftp_gui.dir/src/mainwindow.cpp.o	414f6cdff81f1bf6
+352	4260	1776441215433890714	CMakeFiles/tftp_gui.dir/src/main.cpp.o	2e00148063e244e8
+351	4348	1776441215520891373	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/mocs_compilation.cpp.o	b11c1dfbbde3ac84
+5064	5509	1776441216678900144	tftp_gui	9afca027daf82687
+4	353	1776441680324730737	tftp_gui_autogen/timestamp	609599be14468a97
+4	353	1776441680324730737	tftp_gui_autogen/mocs_compilation.cpp	609599be14468a97
+4	353	1776441680324730737	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/timestamp	609599be14468a97
+4	353	1776441680324730737	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp	609599be14468a97
+354	4237	1776441684221829731	CMakeFiles/tftp_gui.dir/src/main.cpp.o	2e00148063e244e8
+353	4373	1776441684357833177	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/mocs_compilation.cpp.o	b11c1dfbbde3ac84
+355	5043	1776441685025850099	CMakeFiles/tftp_gui.dir/src/mainwindow.cpp.o	414f6cdff81f1bf6
+5043	5465	1776441685446860752	tftp_gui	9afca027daf82687

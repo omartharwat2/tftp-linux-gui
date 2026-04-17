@@ -1,0 +1,5 @@
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/edit_cache.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/rebuild_cache.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen_timestamp_deps.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir
