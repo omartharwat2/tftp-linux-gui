@@ -1,5 +1,11 @@
 /media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/package.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/package_source.dir
 /media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/edit_cache.dir
 /media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/rebuild_cache.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/list_install_components.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/install.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/install/local.dir
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/install/strip.dir
 /media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen_timestamp_deps.dir
 /media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir

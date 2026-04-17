@@ -22,6 +22,7 @@
 #include <QProgressBar>
 #include <QStyle>
 #include <QTimer>
+#include <QIcon>
 
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent),
@@ -60,6 +61,7 @@ MainWindow::~MainWindow()
 void MainWindow::setupUi()
 {
     this->setWindowTitle("TFTP Manager");
+    this->setWindowIcon(QIcon(":/icon.png"));
     this->setMinimumSize(550, 400);
     this->resize(550, 400);
 

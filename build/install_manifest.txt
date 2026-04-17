@@ -1,0 +1,3 @@
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/bin/tftp_gui
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/share/icons/hicolor/256x256/apps/tftp_gui.png
+/media/vartoulo/Kinston-240G/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/share/applications/tftp_gui.desktop

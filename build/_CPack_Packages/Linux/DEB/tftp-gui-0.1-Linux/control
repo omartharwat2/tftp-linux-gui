@@ -1,0 +1,10 @@
+Architecture: amd64
+Depends: tftp-hpa, tftpd-hpa, libc6, libstdc++6
+Description: Modern TFTP Client and Server Manager
+Maintainer: Omar Tharwat
+Package: tftp-gui
+Priority: optional
+Section: network
+Version: 0.1
+Installed-Size: 572
+

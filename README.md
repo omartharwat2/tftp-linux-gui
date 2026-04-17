@@ -62,6 +62,17 @@ ninja
 ./tftp_gui
 ```
 
+## Installation
+
+### Ubuntu / Debian (.deb)
+If you have built the package (using `cpack`), you can install it using:
+```bash
+cd build
+sudo dpkg -i tftp-gui-0.1-Linux.deb
+```
+
+This will install the application binary, the system icon, and create a desktop menu entry.
+
 ## License
 
 This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.

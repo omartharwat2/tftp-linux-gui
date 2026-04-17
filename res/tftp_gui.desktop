@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TFTP Manager
+Comment=Manage TFTP transfers and server configuration
+Exec=tftp_gui
+Icon=tftp_gui
+Terminal=false
+Categories=Network;Utility;
+Keywords=tftp;network;transfer;

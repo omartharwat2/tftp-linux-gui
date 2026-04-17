@@ -1,0 +1,20 @@
+{
+	"BUILD_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen",
+	"CMAKE_BINARY_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui",
+	"CMAKE_SOURCE_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui",
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/include",
+	"INPUTS" : [ "/media/vartoulo/Kinston-240G/tftp-linux-gui/res/icon.png" ],
+	"LOCK_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutoRcc_resources_PNK5WDWK6L_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "PNK5WDWK6L",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutoRcc_resources_PNK5WDWK6L_Used.txt",
+	"SOURCE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/res/resources.qrc",
+	"VERBOSITY" : 0
+}

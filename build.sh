@@ -22,7 +22,10 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
-echo "--- Build Successful ---"
+echo "--- Generating Packages ---"
+cd "$BUILD_DIR" && cpack && cd ..
+
+echo "--- Build & Packaging Successful ---"
 echo "Running the application..."
 
 # Run the application

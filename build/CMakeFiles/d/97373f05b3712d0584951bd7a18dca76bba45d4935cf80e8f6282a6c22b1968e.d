@@ -3,6 +3,7 @@ tftp_gui_autogen/timestamp: \
   CMakeFiles/3.28.3/CMakeCXXCompiler.cmake \
   CMakeFiles/3.28.3/CMakeSystem.cmake \
   tftp_gui_autogen/moc_predefs.h \
+  /media/vartoulo/Kinston-240G/tftp-linux-gui/res/resources.qrc \
   /media/vartoulo/Kinston-240G/tftp-linux-gui/src/main.cpp \
   /media/vartoulo/Kinston-240G/tftp-linux-gui/src/mainwindow.cpp \
   /media/vartoulo/Kinston-240G/tftp-linux-gui/src/mainwindow.h \
@@ -540,6 +541,8 @@ tftp_gui_autogen/timestamp: \
   /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake \
   /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake \
   /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake \
+  /usr/share/cmake-3.28/Modules/CPack.cmake \
+  /usr/share/cmake-3.28/Modules/CPackComponent.cmake \
   /usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake \
   /usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake \
   /usr/share/cmake-3.28/Modules/CheckIncludeFileCXX.cmake \
@@ -563,4 +566,5 @@ tftp_gui_autogen/timestamp: \
   /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake \
   /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake \
   /usr/share/cmake-3.28/Modules/Platform/Linux.cmake \
-  /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake
+  /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake \
+  /usr/share/cmake-3.28/Templates/CPackConfig.cmake.in
