@@ -15,6 +15,8 @@
 #include <QSpinBox>
 #include <QProcess>
 #include <QProgressBar>
+#include <QCheckBox>
+
 
 class MainWindow : public QMainWindow
 {
@@ -55,7 +57,11 @@ private:
 
     // Server Elements
     QLineEdit *folderInput;
+    QCheckBox *secureCheck;
+    QCheckBox *createCheck;
+    QCheckBox *verboseCheck;
     QPushButton *saveServerButton;
+
 
     // Monitoring & Processes
     QProcess *clientProcess;

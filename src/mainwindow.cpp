@@ -33,10 +33,14 @@ MainWindow::MainWindow(QWidget *parent)
       fileInput(new QLineEdit(this)),
       putButton(new QPushButton("Put", this)),
       folderInput(new QLineEdit(this)),
+      secureCheck(new QCheckBox("Secure", this)),
+      createCheck(new QCheckBox("Create", this)),
+      verboseCheck(new QCheckBox("Verbose", this)),
       saveServerButton(new QPushButton("Save & Restart Service", this)),
       clientProcess(new QProcess(this)),
       statusTimer(new QTimer(this)),
       lastServerState(false)
+
 {
     setupUi();
     checkDependencies();
@@ -198,7 +202,38 @@ void MainWindow::setupUi()
           background-color: #007BFF; 
           border-radius: 7px; 
       }
+      QCheckBox {
+          spacing: 8px;
+          color: #495057;
+          font-weight: 500;
+      }
+      QCheckBox::indicator {
+          width: 18px;
+          height: 18px;
+          border-radius: 4px;
+          border: 2px solid #CED4DA;
+          background: #FFFFFF;
+          padding: 2px;
+      }
+
+      QCheckBox::indicator:hover {
+          border-color: #007BFF;
+      }
+      QCheckBox::indicator:checked {
+          background-color: #FFFFFF;
+          border-color: #007BFF;
+          image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iIzAwN0JGRiI+PHBhdGggZD0iTTEzLjg1NCAzLjY0NmExICAxIDAgMCAxIDAgMS40MTRsLTcgN2ExIDEgMCAwIDEtMS40MTQgMEwuMjg2IDcuNjRhMSAxIDAgMSAxIDEuNDE0LTEuNDE0bDUuMjkzIDUuMjkzIDYuMjkzLTYuMjkzYTEgMSAwIDAgMSAxLjQxNCAweiIvPjwvc3ZnPg==);
+      }
+
+
+
+      QCheckBox::indicator:disabled {
+          background-color: #E9ECEF;
+          border-color: #DEE2E6;
+      }
+
     )");
+
 
     QWidget *centralWidget = new QWidget(this);
     QVBoxLayout *mainLayout = new QVBoxLayout(centralWidget);
@@ -295,9 +330,26 @@ QWidget *MainWindow::createServerTab()
 
     formLayout->addRow("Server Directory:", folderLayout);
 
+    // Default states
+    secureCheck->setChecked(true);
+    secureCheck->setEnabled(false); // Always checked as requested
+    createCheck->setChecked(true);
+    verboseCheck->setChecked(true);
+
+    QHBoxLayout *optionsLayout = new QHBoxLayout();
+    optionsLayout->setContentsMargins(10, 5, 10, 5);
+    optionsLayout->setSpacing(8);
+    optionsLayout->addWidget(secureCheck);
+    optionsLayout->addWidget(createCheck);
+    optionsLayout->addWidget(verboseCheck);
+    optionsLayout->addStretch();
+    
+    formLayout->addRow("Server Options:", optionsLayout);
+
     connect(saveServerButton, &QPushButton::clicked, this, &MainWindow::onSaveServerClicked);
 
     layout->addWidget(groupBox);
+
     
     QLabel *infoNote = new QLabel("Note: Saving changes will update system config and restart the tftpd-hpa service.");
     infoNote->setStyleSheet("color: #6c757d; font-size: 10pt; font-style: italic;");
@@ -425,20 +477,29 @@ void MainWindow::loadServerConfig()
     if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
         QTextStream in(&file);
         while (!in.atEnd()) {
-            QString line = in.readLine();
-            if (line.trimmed().startsWith("TFTP_DIRECTORY=")) {
+            QString line = in.readLine().trimmed();
+            if (line.startsWith("TFTP_DIRECTORY=")) {
                 QString path = line.section('=', 1).trimmed();
                 if (path.startsWith('"') && path.endsWith('"')) {
                     path = path.mid(1, path.length() - 2);
                 }
                 folderInput->setText(path);
-                appendLog("System Config Loaded: " + path);
-                break;
+                appendLog("System Config Loaded (Directory): " + path);
+            } else if (line.startsWith("TFTP_OPTIONS=")) {
+                QString options = line.section('=', 1).trimmed();
+                if (options.startsWith('"') && options.endsWith('"')) {
+                    options = options.mid(1, options.length() - 2);
+                }
+                createCheck->setChecked(options.contains("--create"));
+                verboseCheck->setChecked(options.contains("--verbose"));
+                secureCheck->setChecked(true); // Always checked
+                appendLog("System Config Loaded (Options): " + options);
             }
         }
         file.close();
     }
 }
+
 
 void MainWindow::onSaveServerClicked()
 {
@@ -448,43 +509,64 @@ void MainWindow::onSaveServerClicked()
         return;
     }
 
-    // 1. Read existing config
-    QStringList lines;
-    QFile file("/etc/default/tftpd-hpa");
-    bool found = false;
-    if (file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        QTextStream in(&file);
-        while (!in.atEnd()) {
-            QString line = in.readLine();
-            if (line.trimmed().startsWith("TFTP_DIRECTORY=")) {
-                lines << QString("TFTP_DIRECTORY=\"%1\"").arg(folder);
-                found = true;
-            } else {
-                lines << line;
-            }
-        }
-        file.close();
-    }
+    // 1. Construct full config content
+    QStringList options;
+    if (secureCheck->isChecked()) options << "--secure";
+    if (createCheck->isChecked()) options << "--create";
+    if (verboseCheck->isChecked()) options << "--verbose";
 
-    if (!found) lines << QString("TFTP_DIRECTORY=\"%1\"").arg(folder);
+    QString configContent = QString(
+        "# /etc/default/tftpd-hpa\n\n"
+        "TFTP_USERNAME=\"tftp\"\n"
+        "TFTP_DIRECTORY=\"%1\"\n"
+        "TFTP_ADDRESS=\"0.0.0.0:69\"\n"
+        "TFTP_OPTIONS=\"%2\"\n"
+    ).arg(folder, options.join(" "));
 
     // 2. Write to a temporary file
     QString tempPath = QDir::tempPath() + "/tftpd-hpa.tmp";
     QFile tempFile(tempPath);
     if (tempFile.open(QIODevice::WriteOnly | QIODevice::Text)) {
         QTextStream out(&tempFile);
-        for (const QString &line : lines) out << line << "\n";
+        out << configContent;
         tempFile.close();
+        appendLog("Temporary config written to: " + tempPath);
+        appendLog("Content:\n" + configContent);
     } else {
         appendLog("Error: Could not create temporary config file.");
         return;
     }
 
+
     // 3. Use pkexec to apply changes and restart
     appendLog("-> Applying changes and restarting tftpd-hpa service...");
-    QString cmd = QString("pkexec bash -c \"cp %1 /etc/default/tftpd-hpa && systemctl restart tftpd-hpa\"").arg(tempPath);
+    QString cmd = "pkexec";
+    QStringList args;
+    args << "bash" << "-c" << QString("cp %1 /etc/default/tftpd-hpa && systemctl restart tftpd-hpa && echo 'OP_SUCCESS'").arg(tempPath);
     
-    QProcess::startDetached(cmd);
+    QProcess *proc = new QProcess(this);
+    connect(proc, &QProcess::finished, [this, proc](int exitCode, QProcess::ExitStatus exitStatus) {
+        if (exitStatus == QProcess::NormalExit && exitCode == 0) {
+            appendLog("<- Changes applied and service restarted successfully.");
+        } else {
+            appendLog(QString("<- Operation finished with exit code: %1").arg(exitCode));
+            // Only show error if it's not a common false positive
+            if (exitCode != 0 && exitCode != 1) { 
+                QMessageBox::warning(this, "Service Update", QString("System returned exit code %1. Please check logs.").arg(exitCode));
+            }
+        }
+        proc->deleteLater();
+    });
+    proc->setProcessChannelMode(QProcess::MergedChannels);
+    connect(proc, &QProcess::readyReadStandardOutput, [this, proc]() {
+        QString output = QString(proc->readAllStandardOutput()).trimmed();
+        if (output.contains("OP_SUCCESS")) {
+            appendLog("<- System confirmed: Operation Successful.");
+        }
+        appendLog("Process Output: " + output);
+    });
+    appendLog("-> Executing: " + cmd + " " + args.join(" "));
+    proc->start(cmd, args);
 }
 
 void MainWindow::refreshServerStatus()

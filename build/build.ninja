@@ -216,7 +216,7 @@ build tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp | ${cmake_ninja_workdir}tftp
 #############################################
 # Phony custom command for CMakeFiles/tftp_gui_autogen_timestamp_deps
 
-build CMakeFiles/tftp_gui_autogen_timestamp_deps | ${cmake_ninja_workdir}CMakeFiles/tftp_gui_autogen_timestamp_deps: phony /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2 /usr/lib/qt6/libexec/moc /usr/lib/qt6/libexec/uic
+build CMakeFiles/tftp_gui_autogen_timestamp_deps | ${cmake_ninja_workdir}CMakeFiles/tftp_gui_autogen_timestamp_deps: phony /usr/lib/qt6/libexec/moc /usr/lib/qt6/libexec/uic /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.4.2
 
 
 #############################################
