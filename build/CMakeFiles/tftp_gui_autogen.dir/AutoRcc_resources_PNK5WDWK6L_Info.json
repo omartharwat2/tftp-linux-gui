@@ -1,23 +1,22 @@
 {
-	"BUILD_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen",
-	"CMAKE_BINARY_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui",
-	"CMAKE_SOURCE_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui",
+	"BUILD_DIR" : "/home/oomartharwat2/Downloads/tftp-linux-gui/build/tftp_gui_autogen",
+	"CMAKE_BINARY_DIR" : "/home/oomartharwat2/Downloads/tftp-linux-gui/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/oomartharwat2/Downloads/tftp-linux-gui/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/oomartharwat2/Downloads/tftp-linux-gui",
+	"CMAKE_SOURCE_DIR" : "/home/oomartharwat2/Downloads/tftp-linux-gui",
+	"CROSS_CONFIG" : false,
 	"GENERATOR" : "Ninja",
-	"INCLUDE_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/include",
-	"INPUTS" : 
-	[
-		"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/res/icon.png"
-	],
-	"LOCK_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutoRcc_resources_PNK5WDWK6L_Lock.lock",
+	"INCLUDE_DIR" : "/home/oomartharwat2/Downloads/tftp-linux-gui/build/tftp_gui_autogen/include",
+	"INPUTS" : [ "/home/oomartharwat2/Downloads/tftp-linux-gui/res/icon.png" ],
+	"LOCK_FILE" : "/home/oomartharwat2/Downloads/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutoRcc_resources_PNK5WDWK6L_Lock.lock",
 	"MULTI_CONFIG" : false,
 	"OPTIONS" : [ "-name", "resources" ],
 	"OUTPUT_CHECKSUM" : "PNK5WDWK6L",
 	"OUTPUT_NAME" : "qrc_resources.cpp",
 	"RCC_EXECUTABLE" : "/usr/lib/qt6/libexec/rcc",
 	"RCC_LIST_OPTIONS" : [ "--list" ],
-	"SETTINGS_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutoRcc_resources_PNK5WDWK6L_Used.txt",
-	"SOURCE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/res/resources.qrc",
+	"SETTINGS_FILE" : "/home/oomartharwat2/Downloads/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutoRcc_resources_PNK5WDWK6L_Used.txt",
+	"SOURCE" : "/home/oomartharwat2/Downloads/tftp-linux-gui/res/resources.qrc",
+	"USE_BETTER_GRAPH" : true,
 	"VERBOSITY" : 0
 }

@@ -56,10 +56,9 @@ The project uses CMake and requires Qt 6 (Widgets).
 
 Alternatively, build manually:
 ```bash
-mkdir build && cd build
-cmake .. -G Ninja
-ninja
-./tftp_gui
+cmake -S . -B build -G Ninja
+cmake --build build
+./build/tftp_gui
 ```
 
 ## Installation

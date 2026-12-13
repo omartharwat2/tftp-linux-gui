@@ -1,12 +1,12 @@
-# ninja log v5
-2	387	1796650390588782005	tftp_gui_autogen/timestamp	24f0a8a6167a8b76
-2	387	1796650390588782005	/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/timestamp	24f0a8a6167a8b76
-2	387	1796650390588782005	tftp_gui_autogen/mocs_compilation.cpp	24f0a8a6167a8b76
-444	4075	1796650394286768436	CMakeFiles/tftp_gui.dir/src/mainwindow.cpp.o	7eb9196d03184
-2	387	1796650390588782005	/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp	24f0a8a6167a8b76
-443	3343	1796650393555771116	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/mocs_compilation.cpp.o	40ddada942699c56
-4075	4450	1796650394659767068	tftp_gui	5b9cdda8cdfaa952
-388	443	1796650390653781766	tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	728e6565ce04e4fb
-388	443	1796650390653781766	/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	728e6565ce04e4fb
-445	778	1796650390991780525	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp.o	878ca5e4ce817dfa
-444	3223	1796650393435771556	CMakeFiles/tftp_gui.dir/src/main.cpp.o	59135064a441a886
+# ninja log v7
+4	619	1797200647997890603	tftp_gui_autogen/timestamp	aeb47bed3d855825
+4	619	1797200647997890603	tftp_gui_autogen/mocs_compilation.cpp	aeb47bed3d855825
+4	619	1797200647997890603	/home/oomartharwat2/Downloads/tftp-linux-gui/build/tftp_gui_autogen/timestamp	aeb47bed3d855825
+4	619	1797200647997890603	/home/oomartharwat2/Downloads/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp	aeb47bed3d855825
+620	756	1797200648151889043	tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	7c9f41eea2f1cbfb
+620	756	1797200648151889043	/home/oomartharwat2/Downloads/tftp-linux-gui/build/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	7c9f41eea2f1cbfb
+764	936	1797200648172504019	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp.o	6f6c0dfafa50ef91
+757	6146	1797200648164888911	CMakeFiles/tftp_gui.dir/src/main.cpp.o	6c5b790ca2476db5
+756	6282	1797200648163888921	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/mocs_compilation.cpp.o	b3ec1aebe877a6ad
+759	7481	1797200648166888891	CMakeFiles/tftp_gui.dir/src/mainwindow.cpp.o	b35f61fc82bdd7a
+7481	7962	1797200654888820778	tftp_gui	d816857c1e5dd6b0

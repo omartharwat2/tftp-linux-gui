@@ -6,5 +6,4 @@ Package: tftp-gui
 Priority: optional
 Section: network
 Version: 0.1
-Installed-Size: 603
-
+Installed-Size: 623
