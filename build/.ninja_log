@@ -1,12 +1,12 @@
 # ninja log v5
-62	419	1776450961173049428	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp.o	61f76b1ef02d3012
-5	62	1776450960813183776	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	f314b295c43e0f6b
-5	62	1776450960813183776	tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	f314b295c43e0f6b
-5	47	1776503207377367693	tftp_gui_autogen/timestamp	609599be14468a97
-5	47	1776503207377367693	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/timestamp	609599be14468a97
-5	47	1776503207377367693	tftp_gui_autogen/mocs_compilation.cpp	609599be14468a97
-5	47	1776503207377367693	/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp	609599be14468a97
-49	4908	1776503212235377898	CMakeFiles/tftp_gui.dir/src/mainwindow.cpp.o	414f6cdff81f1bf6
-399	4545	1776502478560513856	CMakeFiles/tftp_gui.dir/src/main.cpp.o	2e00148063e244e8
-399	4484	1776502478500073928	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/mocs_compilation.cpp.o	b11c1dfbbde3ac84
-4908	5429	1776503212751385876	tftp_gui	5b9cdda8cdfaa952
+2	387	1796650390588782005	tftp_gui_autogen/timestamp	24f0a8a6167a8b76
+2	387	1796650390588782005	/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/timestamp	24f0a8a6167a8b76
+2	387	1796650390588782005	tftp_gui_autogen/mocs_compilation.cpp	24f0a8a6167a8b76
+444	4075	1796650394286768436	CMakeFiles/tftp_gui.dir/src/mainwindow.cpp.o	7eb9196d03184
+2	387	1796650390588782005	/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp	24f0a8a6167a8b76
+443	3343	1796650393555771116	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/mocs_compilation.cpp.o	40ddada942699c56
+4075	4450	1796650394659767068	tftp_gui	5b9cdda8cdfaa952
+388	443	1796650390653781766	tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	728e6565ce04e4fb
+388	443	1796650390653781766	/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp	728e6565ce04e4fb
+445	778	1796650390991780525	CMakeFiles/tftp_gui.dir/tftp_gui_autogen/PNK5WDWK6L/qrc_resources.cpp.o	878ca5e4ce817dfa
+444	3223	1796650393435771556	CMakeFiles/tftp_gui.dir/src/main.cpp.o	59135064a441a886

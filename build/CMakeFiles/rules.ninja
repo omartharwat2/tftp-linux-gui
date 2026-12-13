@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = /usr/bin/cmake --regenerate-during-build -S/media/vartoulo/Kinston-240G/tftp-linux-gui -B/media/vartoulo/Kinston-240G/tftp-linux-gui/build
+  command = /usr/bin/cmake --regenerate-during-build -S/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui -B/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build
   description = Re-running CMake...
   generator = 1
 

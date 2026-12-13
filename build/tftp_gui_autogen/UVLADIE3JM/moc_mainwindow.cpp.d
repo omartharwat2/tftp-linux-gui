@@ -1,5 +1,5 @@
-/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/UVLADIE3JM/moc_mainwindow.cpp: /media/vartoulo/Kinston-240G/tftp-linux-gui/src/mainwindow.h \
-  /media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/moc_predefs.h \
+/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/UVLADIE3JM/moc_mainwindow.cpp: /media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/src/mainwindow.h \
+  /media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/moc_predefs.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/errno-base.h \
   /usr/include/asm-generic/errno.h \

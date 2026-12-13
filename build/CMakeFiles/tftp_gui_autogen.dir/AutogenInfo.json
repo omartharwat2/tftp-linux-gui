@@ -1,16 +1,16 @@
 {
-	"BUILD_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen",
-	"CMAKE_BINARY_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui",
+	"BUILD_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen",
+	"CMAKE_BINARY_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui",
 	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
 	"CMAKE_LIST_FILES" : 
 	[
-		"/media/vartoulo/Kinston-240G/tftp-linux-gui/CMakeLists.txt",
-		"/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/3.28.3/CMakeSystem.cmake",
+		"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/CMakeLists.txt",
+		"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/CMakeFiles/3.28.3/CMakeSystem.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake",
 		"/usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake",
-		"/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake",
+		"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake",
 		"/usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake",
@@ -180,23 +180,23 @@
 		"/usr/share/cmake-3.28/Modules/CPackComponent.cmake",
 		"/usr/share/cmake-3.28/Templates/CPackConfig.cmake.in",
 		"/usr/share/cmake-3.28/Templates/CPackConfig.cmake.in",
-		"/media/vartoulo/Kinston-240G/tftp-linux-gui/res/resources.qrc"
+		"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/res/resources.qrc"
 	],
-	"CMAKE_SOURCE_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui",
-	"DEP_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/deps",
+	"CMAKE_SOURCE_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui",
+	"DEP_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "tftp_gui_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"/media/vartoulo/Kinston-240G/tftp-linux-gui/src/mainwindow.h",
+			"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/src/mainwindow.h",
 			"MU",
 			"UVLADIE3JM/moc_mainwindow.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/include",
-	"MOC_COMPILATION_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/include",
+	"MOC_COMPILATION_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NO_DEBUG", "QT_WIDGETS_LIB" ],
 	"MOC_DEPEND_FILTERS" : 
 	[
@@ -239,26 +239,26 @@
 		"-c",
 		"/usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/tftp_gui_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/tftp_gui_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
-	"PARALLEL" : 16,
-	"PARSE_CACHE_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/ParseCache.txt",
+	"PARALLEL" : 14,
+	"PARSE_CACHE_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "/usr/lib/qt6/libexec/moc",
 	"QT_UIC_EXECUTABLE" : "/usr/lib/qt6/libexec/uic",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 4,
-	"SETTINGS_FILE" : "/media/vartoulo/Kinston-240G/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/CMakeFiles/tftp_gui_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[
-			"/media/vartoulo/Kinston-240G/tftp-linux-gui/src/main.cpp",
+			"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/src/main.cpp",
 			"MU",
 			null
 		],
 		[
-			"/media/vartoulo/Kinston-240G/tftp-linux-gui/src/mainwindow.cpp",
+			"/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/src/mainwindow.cpp",
 			"MU",
 			null
 		]

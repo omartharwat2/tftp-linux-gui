@@ -36,11 +36,15 @@ private slots:
     void clientProcessFinished(int exitCode, QProcess::ExitStatus exitStatus);
     void clientProcessError(QProcess::ProcessError error);
     void refreshServerStatus();
+    void toggleDarkMode();
+    void readServerJournalOutput();
 
 private:
     void setupUi();
+    void applyTheme(bool dark);
     void checkDependencies();
     void loadServerConfig();
+    void startServerLogMonitor();
 
     QWidget *createClientTab();
     QWidget *createServerTab();
@@ -49,6 +53,7 @@ private:
     QTabWidget *tabWidget;
     QTextEdit *logConsole;
     QProgressBar *progressBar;
+    QPushButton *themeToggleButton;
 
     // Client Elements
     QLineEdit *ipAddressInput;
@@ -65,8 +70,10 @@ private:
 
     // Monitoring & Processes
     QProcess *clientProcess;
+    QProcess *serverLogProcess;
     QTimer *statusTimer;
     bool lastServerState;
+    bool isDarkMode;
 };
 
 #endif // MAINWINDOW_H

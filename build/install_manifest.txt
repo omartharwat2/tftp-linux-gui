@@ -1,3 +1,3 @@
-/media/vartoulo/Kinston-240G/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/bin/tftp_gui
-/media/vartoulo/Kinston-240G/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/share/icons/hicolor/256x256/apps/tftp_gui.png
-/media/vartoulo/Kinston-240G/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/share/applications/tftp_gui.desktop
+/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/bin/tftp_gui
+/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/share/icons/hicolor/256x256/apps/tftp_gui.png
+/media/oomartharwat2/f54a010f-5d10-4930-892c-f76c66f12b69/tftp-linux-gui/build/_CPack_Packages/Linux/TGZ/tftp-gui-0.1-Linux/share/applications/tftp_gui.desktop
